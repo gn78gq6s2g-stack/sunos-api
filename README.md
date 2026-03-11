@@ -5,7 +5,7 @@ A simple Python script to generate songs via the Suno API.
 ## Requirements
 
 - Python 3
-- `requests` (`pip install requests`)
+- Install dependencies: `pip install -r requirements.txt`
 
 ## Setup
 
